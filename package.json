@@ -1,0 +1,9 @@
+{
+  "name": "final-app-photo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "client": "cd frontend && npm start",
+    "server": "cd backend && npm run dev"
+  }
+}
